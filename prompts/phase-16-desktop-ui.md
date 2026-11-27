@@ -26,6 +26,9 @@ in; until then this file collects the material. (PM, 2026-11-10)
    on opening Sync.
 2. Groups bulk-assign lives inside the Sync mode where nobody would look —
    it becomes its own place, and the fix-up 3 people picker moves with it.
+   Its list must load on open. Today it stays empty until Refresh is
+   pressed, and George read that as "no groups" (PROJECT-PLAN §5 item 28).
+   Also drop "on this laptop" from its label.
 3. George's full vent list — awaited; everything that makes him swear at the
    app, in any order, lands here.
 

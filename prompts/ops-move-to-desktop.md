@@ -201,6 +201,28 @@ no Code session mid-fix-up, app closed.
 - **B11.** PROJECT-PLAN Progress 2026-11-16 + §5 item 27; GC.md machine notes
   (desktop PC entry, laptop retired); committed `Ops: development moved to the
   desktop`.
+- **B12. After Phase B (2026-11-16 → 11-27), and where to pick up.**
+  Phase B is **done**; nothing in it is open. Since then:
+  - Pushed: 0 failed stages, 13,294 photos, 0 files. Metadata writer
+    (CLI) wrote the 4 due files, the next push sent their 4 files, and the due
+    count is now 0.
+  - PROJECT-PLAN §5 item 27 (Pillow 13) is fixed and the `<13` cap lifted
+    (`3edc1b5`). Full desktop suite: 784 passed, 1 skipped on Pillow 13.0.0.
+    The stray `desktop/.venv/Lib/site-packages/~il` (the old Pillow DLLs that
+    pip couldn't remove while the app was running) is deleted.
+  - George reported "No groups are listed on the Sync tab." The data is
+    fine: Clay Family has 143 photos and 2 members, and 12,547 photos are
+    unfiled. The Groups list only fills when **Refresh** is pressed. This is
+    old behaviour, not a regression from the move. It is now §5 item 28 and in
+    the Phase 16 backlog. George hasn't said yet whether he wants it fixed now
+    or in Phase 16.
+  - The app log shows `QThread: Destroyed while thread '' is still running`
+    at 09:38 and 12:52 on 2026-11-16, each after an hour or more of running,
+    with no "Photo Archive exiting" line. That widens §5 item 22. **I asked
+    George whether he closed those windows normally; no answer yet.**
+  - Still George's: link the Cowork sessions to the desktop, decide where new
+    scans land, and drop the laptop's retired databases in a few weeks
+    ("Afterwards" above).
 
 This runbook is pre-approved — **GO** for each phase on its machine — but if
 anything does not match reality, append questions under `### Questions` here
