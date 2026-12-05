@@ -37,6 +37,17 @@ no Code session mid-fix-up, app closed.
 - Plug D: into the desktop and, in Disk Management, **assign it the letter
   D:** — every working path in the database and the config is absolute.
 - Repo access: make sure the desktop's git has his GitHub credentials.
+- **Still to do (George, from the desktop):** copy the laptop's Claude Code
+  memory folder `C:\Users\George\.claude\projects\C--programming-Photos\memory\`
+  (over RDP it is `\\tsclient\C\Users\George\.claude\projects\C--programming-Photos\memory\`,
+  the same route B1 used). It is per-machine and not in git, so B1's copy
+  of the repo did not bring it. On the desktop it goes in the `memory\`
+  folder under the `.claude\projects\` entry Claude Code made for
+  `C:\Programming\Photos` — look at which folder name exists there rather
+  than guessing the spelling. Its 2026-11-15 notes (laptop retired,
+  pgAdmin blocks renames) are the newest; anything a desktop session has
+  already written there wins over the laptop copy. (`GC.md`, the `.env`
+  files and the SSH key are done — B1.)
 
 ## Phase B — on the desktop
 1. Clone the repo to `C:\Programming\Photos` (same path as the laptop, so
@@ -122,6 +133,10 @@ no Code session mid-fix-up, app closed.
   nothing on the laptop can push.
 - **A5.** Task Scheduler (non-Microsoft tasks), both Startup folders and
   HKCU Run: nothing references the project.
+- **A6.** The scripted Eject did nothing (Windows lists the drive as a Fixed
+  disk); George removed it by hand and plugged it into the desktop. The
+  Claude Code memory folder is still only on the laptop — see "George, by
+  hand".
 
 ### Phase B — desktop (`DESKTOP-2DP4KF5`), 2026-11-16
 - **B1.** Done by copy, not clone (2026-11-15 PM, robocopy over RDP from
